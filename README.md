@@ -74,6 +74,10 @@ Subitems are stored inside their parent task's `subItems` array. Adding, editing
 
 Tasks are saved in the browser's `localStorage`. Each person who uses the app has their own private list on their own device. Lists don't sync between devices, and clearing browser data erases them.
 
+### Full Write Up
+
+Access the full project report here: https://lasm5605.github.io/layce-smith/projects/to-do-ta-da/
+
 ## Running it locally
  
 You only need this to work on the code. To just use the app, open the [live site](https://leafy-capybara-0d6161.netlify.app).
